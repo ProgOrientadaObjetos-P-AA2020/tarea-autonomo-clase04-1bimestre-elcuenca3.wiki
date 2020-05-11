@@ -1,4 +1,4 @@
-### ToString
+# ToString
 
 El toString() método devuelve una cadena que representa al objeto especificado.
 
@@ -7,8 +7,8 @@ Dentro de los métodos de la clase Object hay varios importantes, entre los que 
 También hay otras maneras de llamar al método toString() de manera implícita. Por ejemplo, siempre que intentes imprimir o transformar a String un objeto, estarás utilizando el método toString():
 Ten en cuenta que utilizar la llamada implícita (mediante String.valueOf() o System.out.println()) sigue precisando que la referencia esté inicializada, ya que, de lo contrario, verás el siguiente aviso de error:
 
-## Robot.java:9: error: variable droid might not have been initialized
-## System.out.println(droid);
+### Robot.java:9: error: variable droid might not have been initialized
+###  System.out.println(droid);
 
 bibliografia:
 https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=666:sobreescribir-metodos-tostring-y-equals-en-java-ejemplos-y-ejercicios-resueltos-comparar-objetos-cu00694b&catid=68&Itemid=188
