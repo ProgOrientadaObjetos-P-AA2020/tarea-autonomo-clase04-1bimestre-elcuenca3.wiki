@@ -16,6 +16,7 @@ Ten en cuenta que utilizar la llamada implícita (mediante String.valueOf() o Sy
 ###  System.out.println(droid);
 
 bibliografia:
+
 https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=666:sobreescribir-metodos-tostring-y-equals-en-java-ejemplos-y-ejercicios-resueltos-comparar-objetos-cu00694b&catid=68&Itemid=188
 
 https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/String/toString
