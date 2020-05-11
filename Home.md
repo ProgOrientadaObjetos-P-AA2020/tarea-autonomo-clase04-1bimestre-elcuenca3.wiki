@@ -2,6 +2,8 @@
 
 El toString() método devuelve una cadena que representa al objeto especificado.
 
+cadena.toString()###  Sintaxis
+
 Dentro de los métodos de la clase Object hay varios importantes, entre los que podemos citar los métodos toString() que devuelve un tipo String y equals (Object obj) que devuelve un tipo boolean. Veamos primero el método toString(). 
 
 También hay otras maneras de llamar al método toString() de manera implícita. Por ejemplo, siempre que intentes imprimir o transformar a String un objeto, estarás utilizando el método toString():
