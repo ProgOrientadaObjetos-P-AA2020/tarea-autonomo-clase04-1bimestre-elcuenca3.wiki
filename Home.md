@@ -13,21 +13,6 @@ También hay otras maneras de llamar al método toString() de manera implícita.
 
 Ten en cuenta que utilizar la llamada implícita (mediante String.valueOf() o System.out.println()) sigue precisando que la referencia esté inicializada, ya que, de lo contrario, verás el siguiente aviso de error:
 
-### Ejemplo
- 
-public class Robot {
-	public static void main(String args[]) {
-		Robot robot = new Robot();
-    System.out.println(robot);
-	}
-  @Override
-  public String toString() {
-    return "Hola, soy un robot";
-  }
-}
-
-### Robot.java:9: error: variable droid might not have been initialized
-###  System.out.println(droid);
 
 bibliografia:
 
