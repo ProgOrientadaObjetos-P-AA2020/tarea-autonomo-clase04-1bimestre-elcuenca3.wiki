@@ -16,12 +16,10 @@ Ten en cuenta que utilizar la llamada implícita (mediante String.valueOf() o Sy
 ### Ejemplo
  
 public class Robot {
-	
 	public static void main(String args[]) {
 		Robot robot = new Robot();
     System.out.println(robot);
 	}
-  
   @Override
   public String toString() {
     return "Hola, soy un robot";
