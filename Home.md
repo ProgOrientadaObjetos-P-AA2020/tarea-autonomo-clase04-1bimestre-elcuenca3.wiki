@@ -16,6 +16,12 @@ Ten en cuenta que utilizar la llamada implícita (mediante String.valueOf() o Sy
 Object obj = new Object();
 Console.WriteLine(obj.ToString());
 
+public String toString (){
+		String mensaje="El empleado se llama "+nombre+" "+apellido+" con "+edad+" años " +
+				"y un salario de "+salario;
+		return mensaje;
+	}
+
 // The example displays the following output:
 //      System.Object
 
