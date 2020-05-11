@@ -13,6 +13,12 @@ También hay otras maneras de llamar al método toString() de manera implícita.
 
 Ten en cuenta que utilizar la llamada implícita (mediante String.valueOf() o System.out.println()) sigue precisando que la referencia esté inicializada, ya que, de lo contrario, verás el siguiente aviso de error:
 
+Object obj = new Object();
+Console.WriteLine(obj.ToString());
+
+// The example displays the following output:
+//      System.Object
+
 
 bibliografia:
 
